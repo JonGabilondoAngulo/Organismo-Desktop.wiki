@@ -1,1 +1,1 @@
-Download Organismo Desktop from the Releases page.
+Download Organismo Desktop App from the Releases page.
